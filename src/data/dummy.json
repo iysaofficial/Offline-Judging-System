@@ -1,0 +1,96 @@
+{
+  "juryName": "Dr. Ahmad Hidayat",
+  "participants": [
+    {
+      "id": 1,
+      "booth_code": "A1",
+      "project_title": "Smart Agriculture IoT System Earthquake Early Warning System",
+      "school": "SMA Negeri 1 Jakarta",
+      "category": "Innovation",
+      "level": "Senior High School",
+      "status_review": false
+    },
+    {
+      "id": 2,
+      "booth_code": "A2",
+      "project_title": "AI-Powered Traffic Management",
+      "school": "SMA Negeri 3 Bandung",
+      "category": "Innovation",
+      "level": "Senior High School",
+      "status_review": true
+    },
+    {
+      "id": 3,
+      "booth_code": "A3",
+      "project_title": "Biodegradable Plastic from Cassava",
+      "school": "SMA Negeri 5 Surabaya",
+      "category": "Environment",
+      "level": "Senior High School",
+      "status_review": true
+    },
+    {
+      "id": 4,
+      "booth_code": "A4",
+      "project_title": "Mobile App for Waste Management",
+      "school": "SMA Negeri 2 Yogyakarta",
+      "category": "Innovation",
+      "level": "Senior High School",
+      "status_review": false
+    },
+    {
+      "id": 5,
+      "booth_code": "A5",
+      "project_title": "Solar-Powered Water Purifier",
+      "school": "SMA Negeri 7 Semarang",
+      "category": "Environment",
+      "level": "Senior High School",
+      "status_review": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "urgency",
+      "title": "Assessment Element for Urgency",
+      "items": [
+        "Level of need",
+        "Local Wisdom",
+        "Relevance of the project to current issues",
+        "Facilities and Infrastructure",
+        "Novelty"
+      ]
+    },
+    {
+      "id": "visibility",
+      "title": "Assessment Element for Visibility",
+      "items": [
+        "Ease of application and implementation",
+        "Scalability and potential for development",
+        "Practical functionality (innovation, usability)",
+        "Commercial viability and affordability"
+      ]
+    },
+    {
+      "id": "scientific",
+      "title": "Presentation and Demonstration (Scientific)",
+      "items": [
+        "Capacity (In Accordance with subject matter/subject to the studied)",
+        "Originality and ethical compliance",
+        "The Completeness of scientific studies (reference, structure and scientific method)",
+        "Standardized laboratory",
+        "Scientific Method"
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "Presentation and Demonstration (Communication)",
+      "items": [
+        "Comprehensiveness of work (research, analysis, write-up, report, journal, statistics, prototype, etc.)",
+        "Presentation (orderliness, coverage, etc.) and Communication skills",
+        "Team Cooperation",
+        "Connection with educational or research goals",
+        "Design of poster",
+        "Ability to answer questions accurately"
+      ]
+    }
+  ]
+}
